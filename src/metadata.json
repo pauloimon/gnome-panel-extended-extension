@@ -1,0 +1,15 @@
+{
+  "name": "[EXTENSION_NAME]",
+  "description": "[EXTENSION_DESCRIPTION]",
+  "uuid": "[EXTENSION_ID]@pauloimon",
+  "url": "https://github.com/pauloimon/[EXTENSION_REPOSITORY]",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51"
+  ]
+}
